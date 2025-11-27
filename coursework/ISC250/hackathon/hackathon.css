@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url('casino.jpg');
+}
+#hit, #stay {
+    padding: 15px 30px;
+	font-size: 20px;
+	font-weight: bold;
+	color: whitesmoke;
+	background: linear-gradient(45deg, #00c6ff, #0072ff); 
+	border: none;
+	border-radius: 12px;
+	box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+	cursor: pointer;
+	transition: all 0.3s ease;
+	margin: 10px;
+}
+
+#hit:hover, #stay:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+#hit:active, #stay:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+#playground{
+	position: absolute;
+	left: 60%;
+}
+#dealer {
+	color: whitesmoke;
+	font-size: 20px;
+	border: none;
+}
+#you {
+	color: whitesmoke;
+	font-size: 20px;
+	border: none;
+}
+#results{
+	color: whitesmoke;
+	font-family: sans-serif;
+	font-weight: bold;
+}
+#dealer-cards img {
+    height: 175px;
+    width: 125px;
+    margin: 1px;
+}
+
+#your-cards img {
+    height: 175px;
+    width: 125px;
+    margin: 1px;
+}
+
+#hit {
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+}
+
+#stay {
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+}

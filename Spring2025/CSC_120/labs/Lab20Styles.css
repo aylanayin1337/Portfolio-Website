@@ -1,0 +1,30 @@
+body{
+	background-color: #A7BEAE;
+}
+#Ktitle{
+	text-align: center;
+}
+.content{
+	position: absolute;
+	left: 40%;
+	top: 30%;
+	width: 20%;
+	height: 400px;
+	background-color: #E7E8D1;
+}
+.numButton{
+	width: 40px;
+	height: 40px;
+	background-color: #A3D3DB;
+}
+.funButton{
+	width: 40px;
+	height: 40px;
+	background-color: #DB0F6B;
+	font-weight: bikd;
+}
+#screen{
+	background-color: white;
+	height: 20px;
+	width: 171px;
+}

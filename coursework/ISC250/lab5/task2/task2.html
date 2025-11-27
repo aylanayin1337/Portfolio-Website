@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<!-- 
+    Knowledge prerequisites:
+    - how nested arrays function, and how to get information out of them (i.e., the arrays in constitution.js)
+    - how a for-of loops function, and how to use the "item"/"each" variable to access each part of a list in sequence
+-->
+
+<html>
+    <head>
+
+        <style>
+            html {
+                background-color: #f0f0f0;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                
+                max-width: 600px;
+                margin: 50px auto;
+                padding: 20px;
+                background-color: #ffffff;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                border-radius: 4px;
+            }
+
+            h1, h2, h3, h4, h5, h6{
+                text-align: center;
+                margin-bottom: 20px;
+            }
+        </style>
+    </head>
+    
+    <body>
+        
+        <button onclick="buildPage();">Build Page</button>
+        
+        
+        <script src="constitution.js"></script>
+        <script>
+            
+            function addElement(type, content){
+                elem = document.createElement(type);
+                elem.innerHTML = content;
+                document.body.appendChild(elem);
+            }
+            
+            function buildPage(){
+                for (let item of constitution) {
+                    addElement(item[0], item[1]);
+                }
+            }
+            
+        </script>
+    </body>
+
+</html>

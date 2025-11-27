@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="Lab21.css">
+	<script src="Lab21Script.js"></script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<div id="QuestionBoard">
+		<p><span id="YesOrNo">Would you like to play a game?</span>
+			<button class="fButton" id="bYes" onclick="YesFunction()">Yes</button>
+			<button class="fButton" id="bNo" onclick="NoFunction()">No</button>
+			<img src="nahNah.gif" id="ugh" height="50%" width="50%"></p>
+		</div>
+	<div id="gameBoard">
+		<p><span id="play">I'm thinking of a number between 1 and 500. Can you guess?</span></p>
+			<input type="text" id="uGuess" placeholder="Enter a number between and 1 and 500"><br>
+			<button class="fButton" onclick="inputGuess()">Enter your guess</button>
+			<p><span id="reply"></span><br>
+				<span id="listOfGuesses">The numbers you have guessed are: </span><br>
+				<span id="NGuesses"></span><br>
+				<img src="YouWin.gif" id='winner'></p></div>
+</body>
+</html>

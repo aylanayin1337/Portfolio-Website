@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		h1{
+			text-align: center;
+		}
+	</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Task 1</title>
+</head>
+<body>
+	<h1 id="clocklabel">THE DATE IS NOW</h1>
+	<h1 id="clocktime"></h1>
+
+	<script>
+        var theDate = Date();
+        var clockElement = document.getElementById("clocktime");
+        clockElement.innerHTML = theDate;
+    </script>
+
+</body>
+</html>

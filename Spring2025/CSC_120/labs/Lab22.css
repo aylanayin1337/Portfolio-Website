@@ -1,0 +1,41 @@
+body{
+	background-color: #A7BEAE;
+}
+form{
+	background-color: #E7E8D1;
+	position: absolute;
+	left: 40%;
+	top: 10%;
+	width: 300px;
+	padding: 1px;
+}
+input{
+	position: absolute;
+	left: auto;
+}
+label{
+	display: inline-block;
+    width: 100px; 
+    text-align: left;
+    margin-left: 10px;
+}
+#hints{
+	position: relative;
+	background-color: #E7E8D1;
+	left: 2px;
+	top: 2px;
+	width: 300px;
+	height: 2px;
+	color: darkred;
+}
+#EnterButton{
+	position: absolute;
+	left: 50%;
+}
+li{
+	list-style: none;
+	margin-bottom: 10px;
+}
+h2{
+	position: absolute;
+}

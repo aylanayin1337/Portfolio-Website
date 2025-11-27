@@ -1,0 +1,39 @@
+body {
+  background-image: url('background.png');
+  background-size: cover; 
+  background-position: center; 
+  font-family: Verdana, Arial;
+}
+header {
+  background-color: #000033; 
+  background-image: url('headerbackblue.jpg'); 
+  background-position: right; 
+  background-repeat: no-repeat;
+  color: #FFFF99;
+  line-height: 400%;
+  text-indent: 1em; 
+}
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+nav {
+  font-weight: bold; 
+  font-size: 1.5em; 
+}
+nav a {
+  text-decoration: none; 
+}
+p {
+  text-indent: 2em;
+}
+footer {
+  text-align: center; 
+  font-style: italic; 
+  font-size: 0.80em; 
+}
+footer small,
+footer i {
+  font-size: initial; 
+  font-style: normal; 
+  display: inline; 
+}

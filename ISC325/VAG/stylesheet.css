@@ -1,0 +1,130 @@
+body{
+    margin: 0;
+}
+
+header{
+	background-color: black;
+	width: 100%;
+	box-sizing: border-box;
+	color: white;
+	padding: 10px;
+}
+
+h1{
+	center;
+}
+nav{
+	text-align: center;
+    text-decoration: none;
+}
+
+nav li{
+	display: inline;
+	padding-left: 50px;
+	padding-right: 50px;
+    text-decoration: none;
+}
+
+.ArtistPage:hover{
+	color: grey;
+	transition-timing-function: ease-in-out;
+}
+
+.ArtistPage {
+	text-decoration: none;
+	color: white;
+	font-size: 1.5rem;
+}
+
+.CurrentPage{
+	text-decoration: underline;
+	color: grey;
+	font-size: 1.5rem;
+}
+
+#Title{
+	text-align: center;
+}
+
+.SiteTitle{
+    font-size: 2em;
+	text-decoration: none;
+	color: white;
+}
+
+.artistname{
+	padding: 100px;
+	background-color:#D9D9D9;
+	text-align: center;
+	margin-top: 40px;
+	font-size: 2em;
+}
+
+.artistname h1{
+	color: white;
+}
+
+.artist-gallery{
+	display: flex;
+    flex-direction: column;
+    gap: 50px;
+	padding: 50px;
+	overflow-y: scroll;
+}
+
+.gallery-painting{
+	display: flex;
+  	align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.gallery-painting img{
+	width: 45%;
+	border-radius: 10px;
+}
+
+.gallery-text{
+	width: 45%;
+	padding: 20px;
+	border-radius: 10px;
+}
+.artist-footer{
+	background-color: black;
+	color: white;
+	text-align: center;
+	padding: 20px;
+	margin-top: 50px;
+}
+
+.home-link {
+  color: white;              
+  text-decoration: none;     
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.home-link:hover {
+  color: #f5e6b3;            
+}
+
+.card{
+	transition-timing-function: ease-in-out;
+}
+
+.card:hover{
+	transform: scale(1.05);
+}
+
+.PageLink{
+	text-decoration: none;
+	color: black;
+}
+
+#PhysicalTimeline{
+	border-left: 6px solid black;
+	position: absolute;
+	left: 50%;
+	height: 200px;
+}

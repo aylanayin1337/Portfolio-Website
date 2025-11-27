@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        
+        <style>
+            
+            #content{
+                font-family: arial;
+                width: 40%;
+                margin: auto;
+                padding: 3%;
+                transition: 1.0s;
+            }
+            
+            #buttons{
+                margin: 5% auto;
+                display: block;
+                height: 100px;
+                width: 40%;
+                background-color: #332244;
+                border-radius: 20px;
+            }
+
+            h1{
+                text-align: center;
+                font-family: Times New Roman;
+            }
+            
+            .imgblock{
+                margin: 0px auto;
+                width: 100%;
+                height: 150px;
+                float: clear;
+            }
+
+            img{
+                margin: 2px auto;
+                width: 33%;
+                float: left;
+            }
+            
+            .day{
+                background-color: #dddddd;
+                color: #000000;
+            }
+            
+            .night{
+                background-color: #002255;
+                color: #ffeedd;
+            }
+            
+            .sunset{
+                background-image: linear-gradient(#FC9C54,#FD5E53);
+                color: #4B3D60;
+            }
+            
+            .sunrise{
+                background-image: linear-gradient(#C8E1F3, #E6E2BC);
+                color: #192B65;
+            }
+
+
+        </style>
+    
+    <script bis_use="true" type="text/javascript" charset="utf-8" data-bis-config="[&quot;facebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;soundcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quot;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2follow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quot;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/checkout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2captcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shopping/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;contacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quot;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plus1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demdex.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quot;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;]" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/traffic.js"></script></head>
+    
+    <body bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJkaXNhYmxlZCIsIkZBQ0VCT09LIjoiZGlzYWJsZWQiLCJUV0lUVEVSIjoiZGlzYWJsZWQiLCJSRURESVQiOiJkaXNhYmxlZCIsIlBJTlRFUkVTVCI6ImRpc2FibGVkIiwiSU5TVEFHUkFNIjoiZGlzYWJsZWQiLCJMSU5LRURJTiI6ImRpc2FibGVkIiwiQ09ORklHIjoiZGlzYWJsZWQifSwidmVyc2lvbiI6IjIuMC4yMiIsInNjb3JlIjoyMDAyMn1d" __processed_ed040625-1daf-4ad0-bf32-5038407df7d8__="true" cz-shortcut-listen="true">
+        
+        <div id="buttons" bis_skin_checked="1">
+            <h1 style="color:white;">Button Panel</h1>
+            <!-- \/ \/ \/ YOUR BUTTONS BELOW! \/ \/ \/ -->
+            <button onclick="changeContentClass('day')">Day Theme</button>
+            <button onclick="changeContentClass('night')">Night Theme</button>
+            <button onclick="changeContentClass('sunrise')">Sunrise Theme</button>
+            <button onclick="changeContentClass('sunset')">Sunset Theme</button>
+            <!-- /\ /\ /\ YOUR BUTTONS ABOVE! /\ /\ /\ -->
+        
+        </div>
+        
+        <div id="content" class="day" bis_skin_checked="1">
+            
+            <h1>This is totally about my cat</h1>
+		
+		    <p>
+			    This is a page dedicated to my cat, Lilbit.
+			    She's pretty great.
+		    </p>
+		    
+		    <div class="imgblock" bis_skin_checked="1">
+		        <img src="./task2_files/lilbit1.jpg">
+		        <img src="./task2_files/lilbit2.jpg">
+		        <img src="./task2_files/lilbit3.jpg">
+		    </div>
+		    
+		    <p>
+			    She has the following bugs and features:
+		    </p>
+		    
+		    <ul>
+			    <li>She was found in the middle of winter hiding in the raccoon enclosure in a Hudson Valley wildlife preserve.</li>
+			    <li>Her roommate at the wildlife preserve was a groundhog named Goethe. Goethe was recovering from being hit by a car and could only turn left.</li>
+			    <li>
+				    She's probably the 
+				    <a href="https://en.wikipedia.org/wiki/American_Shorthair" target="_blank">
+					    American Shorthair 
+				    </a>
+				    breed.
+			    </li>
+			    <li>Lilbit is <strong>not</strong> graceful.</li>
+			    <li>Lilbit <i>is</i> pretty strong; she has beefy little arms.</li>
+			    <li>Lilbit is super sweet.</li>
+		    </ul>
+		    
+		    <p>
+			    That's all, I have no more cat facts. 
+		    </p>
+        
+        </div>
+        
+        <script>
+            
+            //a function to take the name of a predefined theme (i.e. a css class name) 
+            // and immediately apply it directly to the "content" div
+            function changeContentClass(desiredTheme){
+                //  \/ \/ \/  your code below!  \/ \/ \/ 
+                var contentDiv = document.getElementById("content");
+                contentDiv.className = desiredTheme;
+                //  /\ /\ /\  your code above!  /\ /\ /\ 
+            }
+            
+            
+        </script>
+        
+    
+    
+ 
+<deepl-input-controller translate="no"><template shadowrootmode="open"><link rel="stylesheet" href="chrome-extension://cofdbpoegempjloogbagkncekinflcnj/build/content.css"><div dir="ltr" style="visibility: initial !important;"><div class="dl-input-translation-container svelte-95aucy"><div></div></div></div></template></deepl-input-controller></body></html>

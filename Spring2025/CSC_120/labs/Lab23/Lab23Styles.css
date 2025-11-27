@@ -1,0 +1,20 @@
+body{
+	background-color: #BEE4D0;
+}
+.content{
+	position: absolute;
+	left: 25%;
+	width: 50%;
+	top: 10%;
+	background-color: #EDF4F2;
+	padding: 10px;
+	height: 500px;
+}
+nav li{
+	display: inline;
+	list-style: none;
+	padding-left: 15px;
+}
+.content p{
+	text-indent: 5em;
+}

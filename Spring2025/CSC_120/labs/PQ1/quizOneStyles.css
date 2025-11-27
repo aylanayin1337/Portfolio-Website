@@ -1,0 +1,17 @@
+body{
+	background-color: #3cb371;
+}
+.content{
+	background-color: #ffa500;
+}
+#second{
+	 background-color: #00ff40;
+	 color: #808080;
+}
+#third{
+	background-color: #8000ff;
+	color: #330000;
+}
+.content h2 {
+    background-color: #ff8000;
+}

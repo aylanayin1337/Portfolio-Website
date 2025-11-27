@@ -1,0 +1,5 @@
+AuthType Basic
+AuthName "Restricted area"
+AuthBasicProvider external
+AuthExternal pwauth
+Require unix-group cs

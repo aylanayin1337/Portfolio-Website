@@ -1,0 +1,23 @@
+body{
+	background-color: darkblue;
+}
+form{
+	position: relative;
+	left: 35%;
+	top: 30%;
+	width: 30%;
+	height: 45%;
+	background-color: darkgreen;
+	padding: 10px;
+}
+input{
+	position: absolute;
+	left: 38%;
+}
+li{
+	list-style: none;
+}
+h2{
+	text-align: center;
+	color: white;
+}

@@ -1,0 +1,29 @@
+body{
+	background-color: #A7BEAE;
+}
+.content{
+	position: absolute;
+	left: 25%;
+	top: 10%;
+	width: 50%;
+	height: 550px;
+	padding: 12px;
+	background-color: #E7E8D1;
+}
+input{
+	position: absolute;
+	left: 100px;
+	margin-bottom: 5px;
+}
+button{
+	position: absolute;
+	left: 100px;
+}
+#reply{
+	position: absolute;
+	left: 100px;
+	background-color: ghostwhite;
+	width: 285px;
+	height: 16px;
+	border: 2px solid black;
+}

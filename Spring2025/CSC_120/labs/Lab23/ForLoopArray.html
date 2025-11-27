@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" type="text/css" href="Lab23Styles.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>For Loop</title>
+</head>
+<body>
+	<h2>Print an Array with a For Loop</h2>
+	<a href="Lab23.html">Back to Loops Page</a><br>
+	<p id="reply">A list of states I have lived in:<br><ul></p>
+	<p id="reply2">A list of pets I had:<br><ul></p>
+	<script>
+		const states = ["New York", "Texas", "Colorado", "Nebraska", "Illinois"];
+		const pets = ["dog", "cat", "fish", "parrot", "bunny"];
+		for(var i = 0; i < states.length; i++){
+			document.getElementById('reply').innerHTML += "<li>" + states[i]+"</li>";
+		}
+		document.getElementById('reply').innerHTML += "</ul><hr>";
+
+		for(var x of pets){
+			document.getElementById('reply2').innerHTML += "<li>" + x + "</li>";
+		}
+		document.getElementById('reply2').innerHTML += "</ul><hr>";
+	</script>
+
+</body>
+</html>

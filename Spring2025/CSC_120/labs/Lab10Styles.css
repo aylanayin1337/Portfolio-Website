@@ -1,0 +1,19 @@
+body{
+	background-color: royalblue;
+}
+.content{
+	background-color: ghostwhite;
+	width: 50%;
+}
+p{
+	text-indent: 5px;
+	padding: 10px;
+}
+p::first-letter{
+	color: firebrick;
+	font-size: xx-large;
+}
+a:hover{
+	background-color: royalblue;
+	color: ghostwhite;
+}

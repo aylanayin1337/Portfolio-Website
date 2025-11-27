@@ -1,0 +1,35 @@
+.content{
+	font-family: Amatic SC;
+	background-color: #A7BEAE;
+}
+h1, h2{
+	color: #191919;
+	margin: 10px;
+	font-weight: bold;
+	font-size:50px ;
+}
+li{
+	color: black;
+}
+p{
+	color: black;
+	margin: 10px;
+}
+#list1{
+	margin-top: 10px;
+	font-size: 30px;
+	margin: 10px;
+	text-decoration: underline;
+}
+#list2{
+	margin-top: 10px;
+	font-size: 30px;
+	margin: 10px;
+	text-decoration: underline;
+}
+#list3{
+	margin-top: 10px;
+	font-size: 30px;
+	margin: 10px;
+	text-decoration: underline;
+}

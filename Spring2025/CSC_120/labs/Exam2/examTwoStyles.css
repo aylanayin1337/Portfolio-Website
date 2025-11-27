@@ -1,0 +1,39 @@
+body {
+  background-color: #65828B;
+  margin: 0;
+}
+
+.content {
+  background-color: #6B6841;
+  position: absolute;
+  left: 100px;
+  top: 100px;
+  width: 500px;
+  padding: 20px;
+  color: white;
+}
+
+.hint {
+  background-color: white;
+  color: red;
+  padding: 5px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 5px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}

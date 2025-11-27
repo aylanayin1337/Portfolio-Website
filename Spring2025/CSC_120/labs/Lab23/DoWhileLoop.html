@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" type="text/css" href="Lab23Styles.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<h2>Do While Loop</h2>
+	<a href="Lab23.html">Back to Loops Page</a><br>
+	<p id="reply"></p>
+	<script>
+		var i = 1;
+		var printIT = "";
+		do {
+			printIT+="<br> i is equal to: " + i;
+			i++;
+		}while(i < 10);
+		document.getElementById('reply').innerHTML = printIT;
+	</script>
+</body>
+</html>

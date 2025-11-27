@@ -1,0 +1,10 @@
+body{
+	background-color: #A7BEAE;
+}
+.content{
+	position: absolute;
+	left: 10%;
+	width: 80%;
+	height: 800px;
+	background-color: #E7E8D1;
+}

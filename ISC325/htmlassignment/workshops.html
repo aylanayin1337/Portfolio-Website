@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshops & Tastings - Lake View Coffee Roastery</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+<header>
+    <h1>Workshops & Tastings</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="story.html">Our Story</a>
+        <a href="shop.html">Coffee Shop</a>
+        <a href="workshops.html">Workshops</a>
+        <a href="catalog.html">Catalog</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Upcoming Events</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Event</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Nov 20, 2025</td>
+                <td>Hand-Drip Workshop</td>
+                <td>$25</td>
+            </tr>
+            <tr>
+                <td>Nov 27, 2025</td>
+                <td>Coffee Tasting</td>
+                <td>$15</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Register</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="event">Choose Event:</label><br>
+            <select id="event" name="event">
+                <option value="handdrip">Hand-Drip Workshop</option>
+                <option value="tasting">Coffee Tasting</option>
+            </select><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </section>
+
+    <section>
+        <h2>Experience Coffee</h2>
+        <video controls>
+            <source src="images/roasting.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <audio controls>
+            <source src="images/coffee-ambient.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 Lake View Coffee Roastery
+</footer>
+</body>
+</html>

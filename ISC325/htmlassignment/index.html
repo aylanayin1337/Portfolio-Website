@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lake View Coffee Roastery - Home</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Internal CSS for alternating layout -->
+<style>
+    .section {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        margin: 50px 0;
+        gap: 20px;
+    }
+
+    .section img {
+        width: 45%;
+        border-radius: 10px;
+    }
+
+    .section .text {
+        width: 45%;
+        font-size: 18px;
+        color: #4B2E2E;
+    }
+
+    /* Alternate sections: image on right */
+    .section.alt {
+        flex-direction: row-reverse;
+    }
+
+    @media (max-width: 768px) {
+        .section, .section.alt {
+            flex-direction: column;
+        }
+        .section img, .section .text {
+            width: 100%;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="story.html">Our Story</a>
+        <a href="shop.html">Coffee Shop</a>
+        <a href="workshops.html">Workshops</a>
+        <a href="catalog.html">Catalog</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- Banner -->
+<section class="hero">
+    <img src="banner.png" alt="Lake View Coffee Roastery Banner" class = 'banner' style="width:100%; border-radius:10px;">
+</section>
+
+<!-- Section 1: Image left -->
+<section class="section">
+    <img src="images/beans1.jpg" alt="Single-origin Kyoto beans">
+    <div class="text">
+        <h2>Single-Origin Kyoto Beans</h2>
+        <p>Our beans are carefully sourced from Kyoto’s best farms. Every batch is roasted in small quantities to preserve flavor and aroma.</p>
+    </div>
+</section>
+
+<!-- Section 2: Image right -->
+<section class="section alt">
+    <img src="images/roasting.jpg" alt="Coffee roasting process">
+    <div class="text">
+        <h2>Small-Batch Roasting</h2>
+        <p>We roast each batch with precision, bringing out the best notes in aroma and taste. Experience the craft of hand-roasted perfection.</p>
+    </div>
+</section>
+
+<!-- Section 3: Image left -->
+<section class="section">
+    <img src="images/cafe_interior.jpg" alt="Lake View Coffee interior">
+    <div class="text">
+        <h2>Minimalist Cafe Experience</h2>
+        <p>Relax in our cozy Kyoto café, designed to reflect simplicity and elegance. Every corner embodies our love for craft coffee.</p>
+    </div>
+</section>
+
+<!-- Section 4: Image right -->
+<section class="section alt">
+    <img src="images/workshop.jpg" alt="Coffee tasting workshop">
+    <div class="text">
+        <h2>Tastings & Workshops</h2>
+        <p>Join our hands-on workshops and coffee tastings. Learn brewing techniques, discover flavor profiles, and enjoy a full sensory experience.</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    &copy; 2025 Lake View Coffee Roastery
+</footer>
+
+</body>
+</html>

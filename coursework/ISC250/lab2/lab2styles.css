@@ -1,0 +1,49 @@
+.first {
+			width: 650px;
+			height: 500px;
+			background: url("dogmeme1.png") no-repeat;
+			display: inline-block;
+			}
+		.first:hover {
+			background: url("dogmeme.jpg") no-repeat;
+			}
+.second {
+			width: 500px;
+			height: 500px;
+			background: url("drakememe1.png") no-repeat;
+			display: inline-block;
+			}
+		.second:hover {
+			background: url("drakememe.jpg") no-repeat;
+			}
+.third {
+			width: 610px;
+			height: 500px;
+			background: url("labmeme1.png") no-repeat;
+			display: inline-block;
+			}
+		.third:hover {
+			background: url("labmeme.jpg") no-repeat;
+			}
+.fourth {
+			width: 564px;
+			height: 500px;
+			background: url("trainmeme1.png") no-repeat;
+			display: inline-block;
+			}
+		.fourth:hover {
+			background: url("trainmeme.jpeg") no-repeat;
+			}
+.fifth {
+			width: 500px;
+			height: 850px;
+			background: url("squidgame1.png") no-repeat;
+			display: inline-block;
+			}
+		.fifth:hover {
+			background: url("squidgame.jpeg") no-repeat;
+			}
+.content {
+	background-color: #A7BEAE;
+	font-family: fantasy;
+}

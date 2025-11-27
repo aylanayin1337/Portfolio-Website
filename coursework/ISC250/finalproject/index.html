@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Final Project</title>
+</head>
+<body>
+	<p id="clock" class="live-clock"></p><br>
+	<script src="scripts.js"></script>
+	<header>
+		<h1>GoldMan Car Inc.</h1>
+		<nav class="navbuttons">
+			<a href="#catalog" class="btnheader">Catalog</a>
+			<a href="#about" class="btnheader">About</a>
+			<a href="#contact" class="btnheader">Contact</a>
+		</nav>
+	</header>
+	<section id="hero">
+		<img src="hero-car.jpg" alt="Luxury Car" class="hero-img">
+		<h2>Drive Your Dream</h2>
+		<p>Luxury, performance, and reliability – all in one place.</p>
+		<a href="#catalog" class="btnhero">Browse Catalog</a>
+	</section>
+
+	<section id="section1">
+		<h2>The most luxurious cars in the world</h2>
+		<p>We deliver cars to 160 countries</p>
+	</section>
+
+	<section id="catalog" class="catalog">
+  		<h1>Catalog</h1>
+ 		<div class="car-grid">
+    	<div class="car-card">
+  		<div class="car-photos">
+    		<img src="lambo/lambo1.jpg">
+    		<img src="lambo/lambo2.jpg">
+    		<img src="lambo/lambo3.jpg">
+    		<img src="lambo/lambo4.jpg">
+    		<img src="lambo/lambo5.jpg">
+    		<img src="lambo/lambo6.jpg">
+    		<img src="lambo/lambo7.jpg">
+    		<img src="lambo/lambo8.jpg">
+    		<img src="lambo/lambo9.jpg">
+  		</div>
+  			<h3>Lamborghini Huracán 2022</h3>
+  			<p><strong>Price:</strong> $325,000</p>
+  			<p>V10 engine, 602 hp, 0-60 in 2.9 seconds</p>
+  			<button onclick="location.href='lambo.html'">View Details</button>
+		</div>
+		<div class="car-card">
+  		<div class="car-photos">
+    		<img src="bmw/bmw1.jpg">
+    		<img src="bmw/bmw2.jpg">
+    		<img src="bmw/bmw3.jpg">
+    		<img src="bmw/bmw4.jpg">
+    		<img src="bmw/bmw5.jpg">
+    		<img src="bmw/bmw6.jpg">
+    		<img src="bmw/bmw7.jpg">
+  		</div>
+  			<h3>BMW M5 Competition 2023</h3>
+  			<p><strong>Price:</strong> $165,000</p>
+  			<p>V8 engine, 625 hp, 0-60 in 3.2 seconds</p>
+  			<button onclick="location.href='bmw.html'">View Details</button>
+		</div>
+		<div class="car-card">
+  		<div class="car-photos">
+    		<img src="mercedes/mercedes1.jpg">
+    		<img src="mercedes/mercedes2.jpg">
+    		<img src="mercedes/mercedes3.jpg">
+    		<img src="mercedes/mercedes4.jpg">
+    		<img src="mercedes/mercedes5.jpg">
+    		<img src="mercedes/mercedes6.jpg">
+    		<img src="mercedes/mercedes7.jpg">
+    		<img src="mercedes/mercedes8.jpg">
+    		<img src="mercedes/mercedes9.jpg">
+  		</div>
+  			<h3>Mercedes-Benz AMG GT 63 2025</h3>
+  			<p><strong>Price:</strong> $406,000</p>
+  			<p>V8 engine, 612 hp, 0-60 in 2.6 seconds</p>
+  			<button onclick="location.href='mercedes.html'">View Details</button>
+		</div>
+  		</div>
+	</section>
+
+	<section id="about">
+		<h2>About Us</h2>
+		<p>GoldMan Car Inc. offers a curated collection of luxury cars with worldwide delivery, certified inspections, and exclusive concierge support.</p>
+		<h2>Our Location</h2>
+  		<p>Visit our showroom in Oswego, New York</p>
+  		<div class="map-container">
+   			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11584.149433076807!2d-76.53915115!3d43.45981725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d7645b71fd1875%3A0xaf872fa4f759a6!2sSUNY%20Oswego!5e0!3m2!1sen!2sus!4v1747003692828!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  		</div>
+	</section>
+
+	<section id="contact">
+		<h2>Contact Us</h2>
+		<form>
+			<label for="name">Name:</label>
+			<input type="text" id="name" name="name" required><br>
+
+			<label for="email">Email:</label>
+			<input type="email" id="email" name="email" required><br>
+
+			<label for="message">Message:</label>
+			<textarea id="message" name="message" required></textarea><br>
+
+			<button type="submit">Send Message</button>
+		</form>
+	</section>
+
+	<footer>
+		<p>&copy; 2025 GoldMan Car Inc. All rights reserved.</p>
+	</footer>
+</body>
+</html>

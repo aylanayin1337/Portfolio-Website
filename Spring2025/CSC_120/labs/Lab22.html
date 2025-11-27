@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="Lab22.css">
+	<script src="Lab22Scripts.js"></script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Lab 22</title>
+</head>
+<body>
+	<h2>Hints Lab</h2>
+	<form id="myForm" name="theForm" class="group">
+		<legend>Account Info</legend>
+		<p id="hints">&nbsp;</p><br><br><ul>
+			<li><label for="fName">First Name:</label>
+				<input type="text" name="fName" id="fName" placeholder="Enter First Name" required></li>
+			<li><label for="lName">Last Name:</label>
+				<input type="text" name="lName" id="lName" placeholder="Enter Last Name" required></li>
+			<li><label for="eMail">Email Adresss</label>
+				<input type="text" name="eMail" id="eMail" placeholder="Email Address" required autocomplete="off"></li>
+			<li><label for="address">Address:</label>
+				<input type="text" name="address" id="address" placeholder="Address"></li>
+			<li><label for="myState">State:</label>
+				<input type="text" name="myState" id="myState" placeholder="State"></li>
+			<li><label for="myPassword">Password:</label>
+				<input type="password" name="myPassword" id="myPassword" placeholder="Password"></li>
+			<li>&nbsp;</li>
+			<li><button id="enterButton" onclick="enterFunction()">Submit</button></li>
+		</ul>
+	</form>
+</body>
+</html>

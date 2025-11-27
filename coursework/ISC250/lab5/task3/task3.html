@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<!-- color scheme images adapted from: https://blog.thepapermillstore.com/color-theory-color-harmonies/ -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        
+        /* general element tag properties */ 
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        button {
+            display: block;
+            margin: 0 auto 20px auto;
+            cursor: pointer;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+        }
+
+        /* overall app container */
+
+        #app {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+        }
+        
+        /* specific buttons */ 
+        
+        .generate-button{
+            background-color: #0076ff;
+        }
+
+        .generate-button:hover{
+            background-color: #0051cb;
+        }
+
+        .save-button {
+            background-color: #4CAF50;
+        }
+
+        .save-button:hover {
+            background-color: #3F913F;
+        }
+
+        .clear-button {
+            background-color: #af844c;
+        }
+
+        .clear-button:hover {
+            background-color: #913f3f;
+        }
+
+        /* Containers for displaying the data from palette objects */ 
+
+        .palette-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            transition: visibility 0.5s, opacity 0.5s linear;
+        }
+
+        /* Color swatches */
+        .color-swatch {
+            width: 18%;
+            padding-top: 18%;
+            position: relative;
+            text-align: center;
+            border-radius: 5px;
+            cursor: copy;
+        }
+
+        .color-code {
+            position: absolute;
+            bottom: 0px;
+            left: 0;
+            right: 0;
+            font-size: 16px;
+            font-weight: bold;
+            font-family: monospace;
+            background-color: #444444;
+            color:white;
+            border-radius: 0px 0px 5px 5px;
+        }
+
+        .current-palette {
+            margin-bottom: 20px;
+        }
+
+        /* Color scheme indicator */
+        
+        .color-scheme{
+            width: 18%;
+            position: relative;
+            text-align: center;
+        }
+        .scheme-icon{
+            width: 100%;
+        }
+
+        .scheme-name {
+            position: absolute;
+            bottom: 0px;
+            left: 0;
+            right: 0;
+            font-size: 10px;
+            font-weight: bold;
+            
+            background-color: #444444;
+            color:white;
+            border-radius: 3px;
+        }
+
+        /* helper property for hiding the page before vue.js is fully mounted */
+
+        [v-cloak] { 
+            display: none 
+        }
+
+    </style>
+</head>
+<body>
+    <div id="app" v-cloak>
+        
+        <button class="generate-button" @click="generatePalette">Generate Palette</button>
+
+        <div class="current-palette" v-if="currentPalette.colors.length > 0" >
+            
+
+            <!-- COPY THE CODE BELOW -->
+
+            <div class="palette-container">
+                
+                <div class="color-scheme">
+                    
+                    <img class="scheme-icon" v-bind:src="'img/' + currentPalette.scheme + '.png'"></img>
+                    <span class="scheme-name">{{ currentPalette.scheme }}</span>
+
+                </div>
+                <div class="color-swatch" v-for="color in currentPalette.colors" @click="copyToClipboard(color)" :style="{ backgroundColor: color }">
+                    
+                    <span class="color-code">{{ color }}</span>
+
+                </div>
+            
+            </div>
+            
+            <!-- COPY THE CODE ABOVE! -->
+
+
+            <button class="save-button" @click="savePalette">Save Palette</button>
+
+        </div>
+        <div class="saved-palettes" v-if="savedPalettes.length > 0">
+            
+            <h2>Saved Palettes</h2>
+            <button @click="clearStorage()" class="clear-button">Clear Palettes</button>
+
+            <!-- PASTE THE CODE HERE, AND THEN MODIFY IT TO USE A V-FOR AND THE APPROPRIATE DATA OBJECTS -->
+            
+            <div 
+            class="palette-container" 
+            v-for="saved in savedPalettes" 
+            :key="saved.scheme + saved.colors.join(',')">
+
+            <div class="color-scheme">
+                <img class="scheme-icon" v-bind:src="'img/' + saved.scheme + '.png'">
+                <span class="scheme-name">{{ saved.scheme }}</span>
+            </div>
+
+            <div 
+                class="color-swatch" 
+                v-for="color in saved.colors" 
+                @click="copyToClipboard(color)" 
+                :style="{ backgroundColor: color }">
+                <span class="color-code">{{ color }}</span>
+            </div>
+
+            </div>
+
+            <!-- PASTE THE CODE HERE, AND THEN MODIFY IT TO USE A V-FOR AND THE APPROPRIATE DATA OBJECTS -->
+
+        </div>
+        
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="colorWheels.js"></script>
+    <script>
+
+        //first, we create a Vue object. It looks pretty complex, but it's really just:
+            // - data(), all of the data relevant to the app 
+            // - methods, functions that this app has specifically defined for itself
+            // - created(), an indication of what it should do when it's created (some start-up code)
+        const app = Vue.createApp({
+            
+            //the data. it's formed a little oddly, but focus on the object returned. 
+                // - it contains: currentPalette, for storing the current palette
+                // - and a list, savedPalettes, for storing palettes for later
+                //this data is available both to the object for processing and changing, 
+                //and the HTML above, through bindings
+            data() {
+                return {
+                    currentPalette: {scheme: '', colors: []},
+                    savedPalettes: []
+                };
+            },
+
+            //here's the list of methods available to the app
+            methods: {
+                // First up: "generate palette"
+                    // - Essentially, this will pick a random color scheme, a random starting color, 
+                    //   and then call on the functions in "colorWheel.js" to generate a full palette 
+                generatePalette() {
+
+                    //defines the list of available color schemes 
+                    const colorSchemes = [
+                        'monochromatic',
+                        'analogous',
+                        'complementary',
+                        'splitComplementary',
+                        'triadic',
+                        'tetradicSquare',
+                        'tetradicRectangular'
+                    ];
+
+                    //uses random math to select one of the schemes above
+                    const scheme = colorSchemes[Math.floor(Math.random() * colorSchemes.length)];
+
+                    //generate a random color to start
+                    const baseColor = randomHexColor();
+
+                    //define a temporary variable to hold the colors we generate
+                    let colors;
+                    
+                    //a big branching statement!
+                        //uses the current scheme choice to call the appropriate function from colorWheel.js
+                        //the variable 'colors' will then contain a set of colors that follow the chosen scheme
+                    if(scheme == 'monochromatic') {
+                        colors = monochromatic(baseColor);
+                    }else if(scheme == 'analogous') {
+                        colors = analogous(baseColor);
+                    }else if(scheme == 'complementary') {
+                        colors = complementary(baseColor);
+                    }else if(scheme == 'splitComplementary') {
+                        colors = splitComplementary(baseColor);
+                    }else if(scheme == 'triadic') {
+                        colors = triadic(baseColor);
+                    }else if(scheme == 'tetradicSquare') {
+                        colors = square(baseColor);
+                    }else if(scheme == 'tetradicRectangular') {
+                        colors = rectangle(baseColor);
+                    }
+                    
+                    
+                    //now that we've generated a palette, update our main currentPalette object to contain the new colors
+                        //the HTML page will NOTICE this change through its bindings, 
+                        //and automatically update itself to show the new palette
+                    this.currentPalette.scheme = scheme;
+                    this.currentPalette.colors = colors;
+
+                    //finally, report something to the console so we can see what's happening under the hood
+                    console.log("Generated current palette:", this.currentPalette)
+                },
+
+                //method that copies the current palette and inserts it into the list of saved palettes
+                savePalette() {
+
+                    //first, build a new object and stuff it with the info from the current palette
+                    let paletteToSave = {scheme: this.currentPalette.scheme, colors: this.currentPalette.colors}
+                    
+                    //the list method "unshift" adds the new palette object to the front of the list
+                    this.savedPalettes.unshift(paletteToSave);
+
+                    //save the current list of savedPalettes to the "localStorage" object as a JSON string. 
+                    localStorage.setItem("storedPalettes", JSON.stringify(this.savedPalettes));
+
+                    //report to console
+                    console.log("Saved palettes array:", this.savedPalettes)
+                },
+
+                //copies a hex color to the clipboard so the user can paste it elsewhere
+                copyToClipboard(color) {
+                    
+                    //writes the color given in the argument to the navigator's clipboard object.
+                    navigator.clipboard.writeText(color);
+
+                    //report to console
+                    console.log("Copied color to clipboard:", color)
+                },
+
+                //deletes all saved palettes and empties the localStorage
+                clearStorage(){
+                    //reset savedPalettes to an empty list
+                    this.savedPalettes = [];
+
+                    //use localStorage's clear() method to delete all its data
+                    localStorage.clear()
+
+                    //report to console
+                    console.log("Storage cleared.")
+                }
+            },
+
+            //this is the function that fires when the page loads. 
+                // - all that happens here is it asks if any palettes have previously been saved on this page
+                // - it uses the browser's "localStorage" feature, so if you reload the page, you still have them.
+            created() {
+
+                //if there's anything in localStorage called "storedPalettes" at all, we can load it
+                if(localStorage.getItem("storedPalettes") != null){
+                    //loads the previously stored JSON string of palettes, 
+                        //and parses it into an actual list of data objects
+                    this.savedPalettes = JSON.parse(localStorage.getItem("storedPalettes"));
+                }
+            }
+        });
+
+        //finally, we actually attach the above Vue object to the #app html element on the page above. 
+        app.mount('#app');
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" type="text/css" href="Lab23Styles.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>For Loop</title>
+</head>
+<body>
+	<h2>For Loop with a continue statement</h2>
+	<a href="Lab23.html">Back to Loops Page</a><br>
+	<p id="reply"></p>
+	<script>
+		var printIT = "";
+		for(var i = 0; i < 25; i++){
+			if(i === 3){continue;}
+			printIT += "<br>"+i;
+		}
+		document.getElementById('reply').innerHTML = printIT;
+	</script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+body{
+	background-color: whitesmoke;
+}
+.PageHeading{text-align: center;}
+
+.content{
+	background-color: #b36F00;
+	position: absolute;
+	left: 20%;
+	top: 15%;
+	width: 60%;
+	height: 70%;
+	padding: 15px;
+}
+
+.CSSLabsBtn, .htmlLabsBtn{
+	background-color: ffdda6;
+	color: #8d00ff;
+	padding: 16px;
+	font-size: 16px;
+	border: none;
+}
+
+.dropDownHTMLMenu, .dropDownCSSMenu{
+	position: relative;
+	display: inline-block;
+}
+
+.CSS_Labs, .html-Labs{
+	display: none;
+	position: absolute;
+	background-color: #78ffac;
+	min-width: 160px;
+	box-shadow: 0px 8px 16px 0px rgb(0,0,0,0.2);
+	z-index: 1;
+}
+
+.html-Labs a, .CSS_Labs a{
+	color: black;
+	padding: 12px 16px;
+	text-decoration: none;
+	display: block;
+}
+
+.CSS_Labs a:hover{background-color: #ddd;}
+.html-Labs a:hover{background-color: #ddd;}
+
+.dropDownCSSMenu:hover .CSS_Labs{display: block;}
+.dropDownHTMLMenu:hover .html-Labs{display: block;}

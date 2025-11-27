@@ -1,0 +1,41 @@
+#QuestionBoard{
+	position: absolute;
+	left: auto;
+	top: 10%%;
+	width: 500px;
+	border-style: solid;
+	border-color: beige;
+	border-width: 1em;
+	height: 400px;
+	padding: 1px;
+	display: block;
+	background-color: #A7BEAE;
+	text-align: center;
+}
+
+#gameBoard{
+	position: absolute;
+	left: auto;
+	top: auto;
+	width: 500px;
+	border-style: solid;
+	border-color: beige;
+	border-width: 1em;
+	height: 600px;
+	padding: 1px;
+	display: none;
+	background-color: #A7BEAE;
+}
+#ugh{
+	display: none;
+	margin: auto;
+}
+#bYes{
+	display: inline;
+}
+#bNo{
+	display: inline;
+}
+#winner{
+	display: none;
+}
